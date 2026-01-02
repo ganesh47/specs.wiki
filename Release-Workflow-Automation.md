@@ -42,3 +42,9 @@ Release workflow that tags code, publishes GitHub Releases with artifacts, updat
 - Changelog: https://github.com/ganesh47/specs/blob/main/CHANGELOG.md
 - ADR: https://github.com/ganesh47/specs/discussions/16
 - Issue: https://github.com/ganesh47/specs/issues/14
+
+## v0.4.0
+- Release: https://github.com/ganesh47/specs/releases/v0.4.0
+- Changelog: https://github.com/ganesh47/specs/blob/main/CHANGELOG.md
+- ADR: https://github.com/ganesh47/specs/discussions/16
+- Issue: https://github.com/ganesh47/specs/issues/14
